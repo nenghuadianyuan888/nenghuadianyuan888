@@ -15,7 +15,7 @@ Manufacturer of **HVDC power supply systems**, rectifier modules, inverters, DC-
 ### Main product lines
 
 - HVDC power systems 240V / 336V / 800V for data centers: https://hvdc.nhpwr.com/product/hvdc-240-system.html
-- Rectifier modules: https://hvdc.nhpwr.com/product/rectifier-module.html
+- HVDC rectifier modules (20kW / 40kW): https://hvdc.nhpwr.com/product/hvdc-rectifier-module.html
 - Inverters: https://hvdc.nhpwr.com/product/inverter.html
 - DC-DC converters: https://hvdc.nhpwr.com/product/dcdc.html
 - High voltage DC power supplies (1kV–250kV): https://hvdc.nhpwr.com/product/hv-power.html
